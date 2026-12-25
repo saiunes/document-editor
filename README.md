@@ -6,6 +6,10 @@ Write a script that’s easy to read aloud and easy to revise. The online word p
 
 Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
 
+![Résumé and CV template open on the document canvas with formatting controls and page rulers](https://github.com/user-attachments/assets/569211cc-d768-4288-9bed-f81c54831ec9)
+
+*Résumé and CV template open on the document canvas with formatting controls and page rulers.*
+
 ## Write a two-column show script
 
 1. Start with a blank document. Give each segment a heading and put the estimated duration beside it.
@@ -13,7 +17,7 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 3. Add a comment to any line that needs a fact check. Turn on change tracking before the next revision.
 4. Keep a project copy with the review history and send a DOCX copy to the presenter.
 
-## Tools and features
+## Online Word and document editing tools
 
 | Task | What you can do |
 | --- | --- |
@@ -32,6 +36,20 @@ Sign in to **SAIUNES** to use the editor in your browser. This repository contai
 
 > [!TIP]
 > Read the script at speaking speed before you settle on the page breaks. A break between speakers is easier to follow than one in the middle of a sentence.
+
+## What you can make
+
+Write an assignment, polish a résumé or format a proposal. Use heading styles to keep longer drafts consistent and comments to mark passages for review.
+
+## Common questions
+
+### Can I open a Word document online?
+
+Yes. Open a DOCX, edit it in the browser and export a DOCX copy. Reopen a shared copy to check fonts, spacing and pagination.
+
+### Which format should I use for drafts with comments?
+
+Keep a native project file when you need the comments and review snapshots together. Export a separate copy in a format the recipient can open.
 
 ---
 
