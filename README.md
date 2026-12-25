@@ -4,7 +4,7 @@
 
 Write a script that’s easy to read aloud and easy to revise. The online word processor lets you edit a DOCX file, organize a long document with headings and keep review notes alongside the draft.
 
-Sign in to **SAIUNES** to use the editor in your browser. This repository contains the guide only.
+You can use **SAIUNES** Document Editor for free in your browser.
 
 ![Résumé and CV template open on the document canvas with formatting controls and page rulers](https://github.com/user-attachments/assets/569211cc-d768-4288-9bed-f81c54831ec9)
 
